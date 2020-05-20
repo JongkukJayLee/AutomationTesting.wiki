@@ -1,3 +1,9 @@
+* We can write testing code with Jasmine, which is the behavior driven.
+
+* We can run Jasmine code in Protractor, which is testing against web browser.
+
+* We can test them on multiple browser, sometimes, at the same time.
+
 Introduction to testing in Angular 5 with Jasmine, karma and protractor. Jasmine syntax and test service. 
 
 Article and code samples from this tutorial 
